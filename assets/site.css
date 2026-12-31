@@ -1,0 +1,125 @@
+/* 學校主網頁（方向 A：熊與六色圓，園方 2026-12-28 選定）。
+   全部寫在 .pubsite 底下：編輯工具的預覽直接用同一份，不會跟園務系統的樣式混在一起。
+   字級、間距用 cqw（看 .pubsite 自己的寬度，不看螢幕），所以預覽切成手機寬度時長得跟真的手機一樣。
+   主視覺的底是淡黃 #fbf6d3，收在版面寬度內的圓角框，不滿版（園方：原本的黃太刺眼、不要溢出）。 */
+.pubsite{container-type:inline-size;color-scheme:light;background:#fff;color:#2a1a16;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;
+  font-size:18px;line-height:1.7;letter-spacing:normal;text-align:left;overflow-wrap:break-word;
+  --u:#961c21;--ut:#f6e9e6;--ul:#dccfca;--wine:#961c21;--sub:#5c4b46;--round:Huninn,'PingFang TC','Microsoft JhengHei',sans-serif}
+.pubsite *{box-sizing:border-box}
+.pubsite p,.pubsite h1,.pubsite h2,.pubsite h3,.pubsite ul,.pubsite ol,.pubsite dl,.pubsite dd,.pubsite figure{margin:0;padding:0}
+.pubsite img{display:block;max-width:100%;height:auto;border:0}
+.pubsite a{color:#134d9d;text-decoration:underline;text-underline-offset:3px}
+.pubsite a:hover{color:#0c3470}
+.pubsite a:focus-visible{outline:3px solid #134d9d;outline-offset:3px;border-radius:6px}
+.pubsite b{font-weight:700}
+.pubsite .u-about{--u:#c00069;--ut:#fbe6f1;--ul:#ecc6da}
+.pubsite .u-course{--u:#7d2987;--ut:#efe3f1;--ul:#d9c4dd}
+.pubsite .u-enroll,.pubsite .u-home,.pubsite .u-privacy{--u:#961c21;--ut:#f6e9e6;--ul:#dccfca}
+.pubsite .u-news{--u:#006937;--ut:#e2efe8;--ul:#cfdcd4}
+.pubsite .u-open{--u:#8f4c08;--ut:#fdf3e4;--ul:#e3c9a4}
+.pubsite .u-contact{--u:#134d9d;--ut:#e2eaf5;--ul:#c5d3e8}
+
+.pubsite .s-test{padding:8px 24px;background:#2a1a16;color:#fff;text-align:center;font-size:16px}
+.pubsite .s-in{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
+.pubsite .s-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:16px;padding-bottom:16px}
+.pubsite .s-name{color:var(--wine);text-decoration:none;font-family:var(--round);font-size:26px;line-height:1.3;display:inline-flex;align-items:center;min-height:44px}
+.pubsite .s-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.pubsite .s-tel{display:flex;align-items:center;min-height:44px;color:#2a1a16;font-weight:700;text-decoration:none}
+
+.pubsite .s-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:6px 24px;border-radius:28px;border:2px solid var(--wine);
+  background:#fff;color:var(--wine);font-weight:700;text-decoration:none;line-height:1.4}
+.pubsite .s-btn:hover{background:#f9efed;color:#741317}
+.pubsite .s-btn.full{background:var(--wine);color:#fff}
+.pubsite .s-btn.full:hover{background:#741317;color:#fff}
+.pubsite .s-btn.sm{min-height:44px;padding:4px 20px}
+.pubsite .s-btns{display:flex;flex-wrap:wrap;gap:12px}
+
+.pubsite .s-hero{padding:clamp(28px,4.5cqw,56px);border-radius:32px;background:#fbf6d3;display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:32px;align-items:center}
+.pubsite .s-hero .txt{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.pubsite .s-hero h1{font-family:var(--round);font-weight:400;font-size:clamp(38px,5cqw,64px);line-height:1.25;color:var(--wine);white-space:pre-line;letter-spacing:normal}
+.pubsite .s-hero .s-prose{max-width:24em;font-size:20px}
+.pubsite .s-hero .s-btn{min-height:56px;padding:6px 28px;font-size:20px}
+.pubsite .s-hero img{width:min(400px,88%);justify-self:center}
+
+.pubsite .s-dots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(96px,28%),1fr));gap:16px;justify-items:center;padding-top:32px}
+.pubsite .s-dots a{display:flex;align-items:center;justify-content:center;width:100%;max-width:132px;aspect-ratio:1;border-radius:50%;color:#fff;
+  font-family:var(--round);font-size:30px;text-decoration:none;line-height:1.2}
+.pubsite .s-dots a:hover{filter:brightness(.88)}
+/* 內頁的選單：同一組圓，小一點排成一列；現在這一頁外面多一圈 */
+.pubsite .s-dots.mini{display:flex;justify-content:flex-start;gap:clamp(6px,1.4cqw,14px);padding-top:4px;padding-bottom:4px}
+.pubsite .s-dots.mini a{flex:0 1 68px;min-width:0;font-size:clamp(16px,4.6cqw,20px)}
+.pubsite .s-dots.mini a[aria-current]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--dot)}
+
+.pubsite .s-title{padding-top:clamp(32px,4.5cqw,56px)}
+.pubsite .s-title h1{font-family:var(--round);font-weight:400;font-size:clamp(34px,4.4cqw,54px);line-height:1.3;color:var(--u);letter-spacing:normal}
+.pubsite .s-title p{color:var(--sub)}
+.pubsite .s-sec{padding-top:clamp(44px,5.4cqw,72px)}
+.pubsite .is-home .s-sec{padding-top:clamp(64px,7.6cqw,96px)}
+.pubsite .s-end{height:clamp(64px,7.6cqw,88px)}
+.pubsite .s-h2{font-family:var(--round);font-weight:400;font-size:clamp(28px,3.4cqw,40px);line-height:1.3;color:var(--u);white-space:pre-line;letter-spacing:normal}
+.pubsite .s-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:28px 64px;align-items:start}
+.pubsite .s-side{display:grid;grid-template-columns:minmax(0,1fr);gap:16px 48px;align-items:start}
+@container (min-width:820px){.pubsite .s-side{grid-template-columns:minmax(0,300px) minmax(0,1fr)}}
+.pubsite .s-col{display:flex;flex-direction:column;gap:20px;align-items:flex-start;min-width:0}
+.pubsite .s-col > .s-scroll,.pubsite .s-col > .s-list,.pubsite .s-col > .s-pics{width:100%}
+.pubsite .s-prose{display:flex;flex-direction:column;gap:.9em;max-width:38em}
+.pubsite .s-prose ul{padding-left:1.3em;list-style:disc}
+.pubsite .s-prose li + li{margin-top:.3em}
+.pubsite .s-nb{display:inline-block}
+.pubsite .s-note{color:var(--sub);font-size:16px}
+
+.pubsite .s-scroll{overflow-x:auto}
+.pubsite table.s-table{width:100%;border-collapse:separate;border-spacing:0;border-top:3px solid var(--u);text-align:left;font-size:18px;background:none}
+.pubsite .s-table th,.pubsite .s-table td{padding:13px 8px;border-bottom:1px solid var(--ul);font-weight:400;vertical-align:top;background:none;color:inherit;font-size:inherit}
+.pubsite .s-table thead th,.pubsite .s-table tbody th{font-weight:700}
+.pubsite .s-table thead th{white-space:nowrap}
+.pubsite .s-table tbody th{white-space:nowrap}
+.pubsite .s-table .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.pubsite .s-pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:20px}
+.pubsite .s-pics.few{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))}
+/* 圖文放 2 張以上：照片整排在文字下面。一排 3 張；2 張、4 張時一排 2 張，5 張是上 2 下 3 */
+.pubsite .s-shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;padding-top:28px}
+.pubsite .s-shots > *{grid-column:span 2}
+.pubsite .s-shots:is(.n2,.n4) > *,.pubsite .s-shots.n5 > :nth-child(-n+2){grid-column:span 3}
+.pubsite .s-pic{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;background:var(--ut)}
+.pubsite .s-theme{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:24px;align-items:end}
+.pubsite .s-theme .s-col{gap:16px}
+
+/* 手機：相簿一排 2 張；圖文的第一張滿寬、其他一排 2 張（剩一張也滿寬） */
+@container (max-width:640px){
+  .pubsite .s-pics.album,.pubsite .s-shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pubsite .s-shots{padding-top:20px}
+  .pubsite .s-shots[class] > :nth-child(n){grid-column:auto}
+  .pubsite .s-shots[class] > :first-child:nth-child(n),.pubsite .s-shots[class] > :last-child:nth-child(even){grid-column:1/-1}
+  .pubsite .s-pics.album .s-pic,.pubsite .s-shots .s-pic{border-radius:16px}
+}
+
+.pubsite .s-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:0 48px;list-style:none}
+.pubsite .s-list.one{grid-template-columns:minmax(0,1fr)}
+.pubsite .s-list a,.pubsite .s-list .row{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:60px;padding:14px 0;border-bottom:1px solid var(--ul);color:#2a1a16;text-decoration:none}
+.pubsite .s-list a:hover b{text-decoration:underline;text-underline-offset:4px}
+.pubsite .s-list span{color:var(--sub);font-size:16px}
+.pubsite .s-list a.more{color:var(--u)}
+/* 公開資訊最上面的目錄 */
+.pubsite .s-toc{padding-top:28px}
+.pubsite .s-toc .s-list{padding:12px 28px 24px;border-radius:24px;background:var(--ut)}
+.pubsite .s-band{margin-top:clamp(64px,7.6cqw,96px);background:var(--ut)}
+.pubsite .s-band .s-in{padding-top:clamp(48px,5.6cqw,72px);padding-bottom:clamp(48px,5.6cqw,72px);display:flex;flex-direction:column;gap:28px}
+.pubsite .s-faq{display:flex;flex-direction:column;width:100%}
+.pubsite .s-faq > div{padding:20px 0;border-bottom:1px solid var(--ul)}
+.pubsite .s-faq > div:first-child{border-top:3px solid var(--u)}
+.pubsite .s-faq dt{font-weight:700;font-size:20px;margin-bottom:6px}
+.pubsite .s-map{width:100%;min-height:180px;border-radius:24px;background:var(--ut);display:flex;align-items:center;justify-content:center;padding:32px}
+.pubsite .s-doc{display:block;width:100%;max-width:820px;border-radius:12px;border:1px solid var(--ul)}
+
+.pubsite .s-foot{background:var(--wine);color:#fff;font-size:16px}
+.pubsite .s-foot .s-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-top:28px;padding-bottom:28px}
+.pubsite .s-foot span{display:flex;flex-wrap:wrap;gap:4px 24px}
+.pubsite .s-foot a{color:#fff;display:inline-flex;align-items:center;min-height:32px}
+.pubsite .s-foot a:hover{color:#fff;text-decoration-thickness:2px}
+
+/* 只在編輯工具的預覽出現：還沒寫、還沒有資料的地方 */
+.pubsite .s-todo{padding:20px 24px;border:2px dashed var(--ul);border-radius:16px;color:var(--sub);background:#fff}
+@media print{.pubsite .s-tools,.pubsite .s-dots,.pubsite .s-foot{display:none}}
